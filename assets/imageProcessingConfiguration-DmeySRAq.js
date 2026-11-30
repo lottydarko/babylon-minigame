@@ -1,1 +1,0 @@
-import{Kn as e,qn as t}from"./directionalLight-BnvOQJih.js";t(),e();
