@@ -1,0 +1,1 @@
+import{Tr as e}from"./directionalLight-BnvOQJih.js";import{t}from"./flowGraphKeyboardEventBlock-uCxP3lzG.js";var n=class extends t{constructor(e){super(e),this.type=`KeyUp`}getClassName(){return`FlowGraphKeyUpEventBlock`}},r=!1;function i(){r||(r=!0,e(`FlowGraphKeyUpEventBlock`,n))}export{n as FlowGraphKeyUpEventBlock,i as RegisterFlowGraphKeyUpEventBlock};
